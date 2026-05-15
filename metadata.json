@@ -1,0 +1,8 @@
+{
+  "name": "AI Web3 Auto-Architect",
+  "description": "An intelligent knowledge management and architectural modeling tool for AI and Web3 ecosystems, featuring interactive graph visualization and automated structuring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
